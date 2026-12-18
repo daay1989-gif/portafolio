@@ -1,0 +1,127 @@
+{
+  "meta": {
+    "title": "Diego Aceituno | Analista Programador · Desarrollador Fullstack",
+    "description": "Diego Aceituno, Analista Programador y desarrollador Fullstack en Santiago de Chile: aplicaciones web, APIs REST y bases de datos. Conoce su trayectoria y su trabajo."
+  },
+  "nav": {
+    "process": "Proceso",
+    "work": "Trabajos",
+    "contact": "Contacto",
+    "language": "Idioma",
+    "skipToContent": "Saltar al contenido"
+  },
+  "hero": {
+    "kicker": "Analista Programador · Desarrollador Fullstack",
+    "titleStart": "Desarrollo aplicaciones web y APIs que resuelven problemas",
+    "titleEmphasis": "reales.",
+    "lead": "Soy Analista Programador y desarrollador Fullstack, con especial interés en el backend y las APIs REST. Autodidacta y en constante aprendizaje: convierto requisitos en soluciones limpias, bien estructuradas y listas para producción.",
+    "factsLabel": "Datos",
+    "now": "ahora",
+    "nowValue": "En búsqueda de nuevas oportunidades laborales",
+    "studies": "estudios",
+    "studiesValue": "Analista Programador Computacional titulado de AIEP",
+    "daily": "stack",
+    "dailyValue": "JavaScript, Node.js, Express y PostgreSQL",
+    "localTime": "hora local",
+    "photoAlt": "Foto de Diego Aceituno",
+    "cta": "Cómo trabajo",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "motion": "Mover con el celular"
+  },
+  "work": {
+    "label": "Mis trabajos",
+    "title": "Mis trabajos.",
+    "intro": "Sitios, sistemas y propuestas. Elige uno en la lista o en la pared para abrir su demo.",
+    "list": "Lista de trabajos",
+    "open": "Abrir demo",
+    "openSite": "Ver demo en vivo",
+    "prev": "Trabajo anterior",
+    "next": "Trabajo siguiente",
+    "note": "Más proyectos en camino. El código de API Tienda está en GitHub.",
+    "variants": "Variantes",
+    "notes": "Decisiones de diseño",
+    "noteGoTo": "Ir a la sección",
+    "fonts": "Tipografías",
+    "palette": "Paleta",
+    "builtWith": "Hecho con",
+    "visit": "Visitar sitio",
+    "opensInNewTab": "(se abre en una pestaña nueva)",
+    "play": "Recorrido",
+    "pause": "Pausar",
+    "sync": "Sincronizar",
+    "live": "En vivo",
+    "screens": "Capturas",
+    "view": "Vista",
+    "mobile": "Celular",
+    "desktop": "Escritorio",
+    "info": "Ficha",
+    "close": "Cerrar",
+    "loading": "Cargando",
+    "screenshotAlt": "Captura de página completa",
+    "liveTitle": "Sitio en vivo",
+    "whatIDo": "Qué hago",
+    "empty": "Estoy preparando esta sección con mis proyectos. Mientras tanto, puedes escribirme o revisar mi GitHub."
+  },
+  "contact": {
+    "title": "¿Tienes un proyecto en mente?",
+    "titleEmphasis": "Conversemos.",
+    "text": "Desarrollo web, APIs REST, integraciones y soluciones backend a medida. Cuéntame qué necesitas y lo vemos.",
+    "elsewhere": "redes",
+    "credit": "Diseñado y programado por Diego Aceituno.",
+    "code": "Código de este sitio",
+    "backToTop": "Volver arriba",
+    "folder": "contacto",
+    "cmdAbout": "cat servicios.txt",
+    "cmdFacts": "cat sobre-mi.txt"
+  },
+  "process": {
+    "intro": "Inicio",
+    "rail": "Etapas",
+    "scroll": "Desliza hacia abajo",
+    "noWebgl": "Tu navegador no tiene WebGL activo, así que ves solo el texto.",
+    "sections": [
+      {
+        "id": "estructura",
+        "kicker": "01 · Estructura",
+        "title": "Todo parte del esqueleto.",
+        "text": "Así encaro cada desarrollo, sea una landing sencilla o una plataforma compleja. Primero el orden: qué datos entran, qué necesita el usuario y cómo se ve en el celular."
+      },
+      {
+        "id": "capas",
+        "kicker": "02 · Capas",
+        "title": "Tres capas, una sola experiencia.",
+        "text": "HTML ordena, CSS viste y JavaScript da vida. Cuando el proyecto lo pide, sumo una cuarta: una escena 3D que se dibuja en la tarjeta gráfica, como esta página."
+      },
+      {
+        "id": "diseno",
+        "kicker": "03 · Diseño",
+        "title": "Un diseño con volumen.",
+        "text": "Color, tipografía y luz de verdad: cada elemento tiene profundidad, proyecta sombra y refleja su entorno. La marca deja de ser plana."
+      },
+      {
+        "id": "movimiento",
+        "kicker": "04 · Movimiento",
+        "title": "Se mueve contigo.",
+        "text": "El scroll mueve la cámara y el mouse (o el giroscopio del celular) inclina la escena. El movimiento acompaña la lectura en vez de taparla."
+      },
+      {
+        "id": "lanzamiento",
+        "kicker": "05 · Lanzamiento",
+        "title": "Lista para salir al mundo.",
+        "text": "Liviana, rápida y pensada también para el celular. Código limpio, pruebas y un deploy estable; y si tu proyecto lo necesita, lo integro con APIs y servicios externos."
+      }
+    ],
+    "layers": [
+      "HTML · estructura",
+      "CSS · diseño",
+      "JS · interacción"
+    ],
+    "model": {
+      "title1": "Tu idea,",
+      "title2": "en la web.",
+      "button": "Hablemos",
+      "nav": "Contacto"
+    }
+  }
+}

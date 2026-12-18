@@ -1,0 +1,127 @@
+{
+  "meta": {
+    "title": "Diego Aceituno | Computer Analyst · Fullstack Developer",
+    "description": "Diego Aceituno, Computer Analyst and Fullstack Developer in Santiago, Chile: web applications, REST APIs and databases. Explore his background and work."
+  },
+  "nav": {
+    "process": "Process",
+    "work": "Work",
+    "contact": "Contact",
+    "language": "Language",
+    "skipToContent": "Skip to content"
+  },
+  "hero": {
+    "kicker": "Computer Analyst · Fullstack Developer",
+    "titleStart": "I build web applications and APIs that solve real",
+    "titleEmphasis": "problems.",
+    "lead": "I'm a Computer Analyst and Fullstack Developer with a strong interest in backend development and REST APIs. Self-taught and always learning: I turn requirements into clean, well-structured solutions ready for production.",
+    "factsLabel": "Facts",
+    "now": "now",
+    "nowValue": "Open to new job opportunities",
+    "studies": "studies",
+    "studiesValue": "Computer Programming Analyst, AIEP graduate",
+    "daily": "stack",
+    "dailyValue": "JavaScript, Node.js, Express & PostgreSQL",
+    "localTime": "local time",
+    "photoAlt": "Photo of Diego Aceituno",
+    "cta": "How I work",
+    "copy": "Copy",
+    "copied": "Copied",
+    "motion": "Move with your phone"
+  },
+  "work": {
+    "label": "My work",
+    "title": "My work.",
+    "intro": "Websites, systems and proposals. Pick one from the list or the wall to open its demo.",
+    "list": "Work list",
+    "open": "Open demo",
+    "openSite": "Open live demo",
+    "prev": "Previous project",
+    "next": "Next project",
+    "note": "More projects on the way. API Tienda's code is on GitHub.",
+    "variants": "Variants",
+    "notes": "Design decisions",
+    "noteGoTo": "Go to section",
+    "fonts": "Typefaces",
+    "palette": "Palette",
+    "builtWith": "Built with",
+    "visit": "Visit site",
+    "opensInNewTab": "(opens in a new tab)",
+    "play": "Tour",
+    "pause": "Pause",
+    "sync": "Sync",
+    "live": "Live",
+    "screens": "Screens",
+    "view": "View",
+    "mobile": "Mobile",
+    "desktop": "Desktop",
+    "info": "Details",
+    "close": "Close",
+    "loading": "Loading",
+    "screenshotAlt": "Full-page screenshot",
+    "liveTitle": "Live site",
+    "whatIDo": "What I do",
+    "empty": "I'm getting this section ready with my projects. In the meantime, feel free to reach out or check my GitHub."
+  },
+  "contact": {
+    "title": "Have a project in mind?",
+    "titleEmphasis": "Let's talk.",
+    "text": "Web development, REST APIs, integrations and custom backend solutions. Tell me what you need and let's figure it out.",
+    "elsewhere": "social",
+    "credit": "Designed and built by Diego Aceituno.",
+    "code": "Source of this site",
+    "backToTop": "Back to top",
+    "folder": "contact",
+    "cmdAbout": "cat services.txt",
+    "cmdFacts": "cat about-me.txt"
+  },
+  "process": {
+    "intro": "Intro",
+    "rail": "Stages",
+    "scroll": "Scroll down",
+    "noWebgl": "Your browser doesn't have WebGL enabled, so you're only seeing the text.",
+    "sections": [
+      {
+        "id": "structure",
+        "kicker": "01 · Structure",
+        "title": "It all starts with the skeleton.",
+        "text": "This is how I approach every build, from a simple landing page to a complex platform. Order comes first: what data goes in, what the user needs and how it looks on a phone."
+      },
+      {
+        "id": "layers",
+        "kicker": "02 · Layers",
+        "title": "Three layers, one experience.",
+        "text": "HTML organizes, CSS dresses and JavaScript brings it to life. When a project calls for it, I add a fourth: a 3D scene drawn by the graphics card, like this page."
+      },
+      {
+        "id": "design",
+        "kicker": "03 · Design",
+        "title": "Design with volume.",
+        "text": "Color, type and real light: every element has depth, casts a shadow and reflects its surroundings. Your brand stops being flat."
+      },
+      {
+        "id": "motion",
+        "kicker": "04 · Motion",
+        "title": "It moves with you.",
+        "text": "Scrolling moves the camera, and the mouse (or your phone's gyroscope) tilts the scene. Motion supports the reading instead of covering it."
+      },
+      {
+        "id": "launch",
+        "kicker": "05 · Launch",
+        "title": "Ready to go live.",
+        "text": "Light, fast and built for phones too. Clean code, tests and a stable deploy; and if your project needs it, I connect it to external APIs and services."
+      }
+    ],
+    "layers": [
+      "HTML · structure",
+      "CSS · design",
+      "JS · interaction"
+    ],
+    "model": {
+      "title1": "Your idea,",
+      "title2": "on the web.",
+      "button": "Let's talk",
+      "nav": "Contact"
+    }
+  }
+}
