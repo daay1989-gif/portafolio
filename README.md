@@ -70,9 +70,10 @@ de la presentación cabe sin scroll en 1366×657, 1440×789 y 1920×953.
 
 ### Mis trabajos
 
-Cada trabajo se define como un objeto `Sheet` en `src/content/sheets.ts`. El primero es **API
-Tienda** (`api-tienda`), un trabajo de datos (`table`): su placa en la pared 3D lleva el título y la
-lista, y al hacer clic abre su demo con la tabla de tareas, el stack y el enlace al repositorio.
+Cada trabajo se define como un objeto `Sheet` en `src/content/sheets.ts`: **API Tienda** (trabajo de
+datos) y cuatro sitios publicados (trabajos visuales): **Juria**, **Sellside**, **PCCIELOS** y
+**MEC Sistemas Eléctricos**. API Tienda lleva su placa con el título y la lista, y al hacer clic abre
+su demo con la tabla de tareas, el stack y el enlace al repositorio.
 
 Para agregar un trabajo visual (`pages`), sube sus capturas y define su geometría (ver
 `scripts/capture-showcase.mjs`). Cada trabajo aparece como una placa de vidrio en la pared 3D (con
@@ -93,9 +94,11 @@ Cada trabajo visual necesita en `public/prototypes/<slug>/` capturas JPEG de pá
 `desktop.jpg` (1280 de ancho), `mobile.jpg` (390 de ancho a 1.6x = 624 px) y `thumb.jpg` (el recorte
 1280×800 de arriba de `desktop.jpg`, a 960×600). Además necesita su entrada en
 `src/content/showcase-geometry.json`. Las capturas y la geometría las genera
-`scripts/capture-showcase.mjs` (Playwright con Chrome; instrucciones en su encabezado). Si una
-página cambia, hay que recapturar y regenerar la geometría y la miniatura. La lista de páginas a
-capturar va en un JSON fuera del repo (las rutas pueden llevar nombres reales de clientes).
+`scripts/capture-showcase.mjs` (Playwright con Chrome; si no está Chrome, `CHROME_CHANNEL=msedge`
+usa Edge. Instrucciones en su encabezado). Genera `desktop.jpg`, `mobile.jpg`, `thumb.jpg` y la
+geometría. Si una página cambia, hay que recapturar. La lista de páginas a capturar va en un JSON
+fuera del repo (las rutas pueden llevar nombres reales de clientes). El campo `css` del target sirve
+para ocultar chats flotantes o banners que no deben salir en la captura.
 
 ## Estructura
 

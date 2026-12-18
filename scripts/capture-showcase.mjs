@@ -1,8 +1,9 @@
 // Captura las páginas del visor de propuestas y genera src/content/showcase-geometry.json.
 //
-// Uso (Node ≥ 20, con Google Chrome instalado):
+// Uso (Node ≥ 20, con Google Chrome o Microsoft Edge instalado):
 //   npm i --no-save playwright-core
 //   node scripts/capture-showcase.mjs <targets.json> [slug1,slug2,...]
+// Con `CHROME_CHANNEL=msedge` usa Edge en vez de Chrome.
 //
 // <targets.json> vive FUERA del repo. Formato:
 //   { "base": "http://localhost:3001",
@@ -103,7 +104,27 @@ async function open(page, t) {
 }
 
 const geometry = fs.existsSync(geometryFile) ? JSON.parse(fs.readFileSync(geometryFile, "utf8")) : {};
-const browser = await chromium.launch({ channel: "chrome", headless: true });
+const browser = await chromium.launch({ channel: process.env.CHROME_CHANNEL || "chrome", headless: true });
+
+// thumb.jpg: recorte 1280×800 de la parte superior de desktop.jpg, reducido a 960×600 (la placa 3D
+// mide 3.2 × 2.0). Se hace en el mismo navegador para no depender de otra herramienta de imágenes.
+async function makeThumb(file) {
+  const data = fs.readFileSync(file).toString("base64");
+  const ctx = await browser.newContext({ viewport: { width: 960, height: 600 } });
+  const page = await ctx.newPage();
+  await page.setContent(`<body style="margin:0"><img id="src" src="data:image/jpeg;base64,${data}"></body>`);
+  await page.waitForFunction(() => document.getElementById("src")?.complete);
+  const out = await page.evaluate(() => {
+    const img = document.getElementById("src");
+    const canvas = document.createElement("canvas");
+    canvas.width = 960;
+    canvas.height = 600;
+    canvas.getContext("2d").drawImage(img, 0, 0, 1280, 800, 0, 0, 960, 600);
+    return canvas.toDataURL("image/jpeg", 0.8);
+  });
+  fs.writeFileSync(file.replace(/desktop\.jpg$/, "thumb.jpg"), Buffer.from(out.split(",")[1], "base64"));
+  await ctx.close();
+}
 
 for (const t of targets) {
   if (only && !only.includes(t.slug)) continue;
@@ -116,6 +137,7 @@ for (const t of targets) {
   await prepare(page, t.keepOffer, t.css);
   const desktop = await measure(page);
   await page.screenshot({ path: path.join(dir, "desktop.jpg"), type: "jpeg", quality: 72, ...SHOT });
+  await makeThumb(path.join(dir, "desktop.jpg"));
   await ctx.close();
 
   ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1.6, isMobile: true, hasTouch: true });

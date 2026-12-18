@@ -25,7 +25,7 @@ type GeometryViewport = {
   height: number;
   width: number;
   sections: number[];
-  pins: [number, number][];
+  pins: number[][];
 };
 
 export type PageGeometry = {
@@ -168,5 +168,89 @@ export const sheets: Sheet[] = [
         },
       ],
     },
+  },
+  {
+    id: "juria",
+    tab: { es: "Juria", en: "Juria" },
+    title: { es: "Juria", en: "Juria" },
+    kind: { es: "Sitio web · Legal tech", en: "Website · Legal tech" },
+    summary: {
+      es: "Sitio de Juria: abogados de divorcio online con precio cerrado. Un cuestionario evalúa el caso, un abogado de familia lo revisa y responde en menos de 24 horas hábiles con un plan y un precio claro.",
+      en: "Juria's site: online divorce lawyers with a fixed price. A questionnaire assesses the case, a family lawyer reviews it and replies within 24 business hours with a clear plan and price.",
+    },
+    color: "#5b3f78",
+    url: "https://www.juria.cl/",
+    stack: ["Next.js", "React"],
+    pages: [
+      {
+        slug: "juria",
+        palette: ["#f7f4f2", "#18131f", "#5b3f78", "#e8dff0"],
+        liveUrl: "https://www.juria.cl/",
+        notes: [],
+      },
+    ],
+  },
+  {
+    id: "sellside",
+    tab: { es: "Sellside", en: "Sellside" },
+    title: { es: "Sellside", en: "Sellside" },
+    kind: { es: "Sitio web · Cloud y TI", en: "Website · Cloud & IT" },
+    summary: {
+      es: "Sitio corporativo de Sellside, partner de Odoo: transformación digital, desarrollo de aplicaciones, soluciones cloud y migración a la nube.",
+      en: "Sellside's corporate site, an Odoo partner: digital transformation, application development, cloud solutions and migration to the cloud.",
+    },
+    color: "#f7941d",
+    url: "https://www.sellside.cl/",
+    stack: ["Odoo"],
+    pages: [
+      {
+        slug: "sellside",
+        palette: ["#07090c", "#ffffff", "#f7941d", "#2cf8f8"],
+        liveUrl: "https://www.sellside.cl/",
+        notes: [],
+      },
+    ],
+  },
+  {
+    id: "pccielos",
+    tab: { es: "PCCIELOS", en: "PCCIELOS" },
+    title: { es: "PCCIELOS", en: "PCCIELOS" },
+    kind: { es: "Sitio web · Construcción", en: "Website · Construction" },
+    summary: {
+      es: "Sitio de PCCIELOS, empresa con más de 35 años en venta e instalación de cielos americanos, cielos de yeso y proyectos especiales para salud, comercio y oficinas.",
+      en: "PCCIELOS's site, a company with over 35 years selling and installing American ceilings, gypsum ceilings and special projects for healthcare, retail and offices.",
+    },
+    color: "#1e3a5f",
+    url: "https://pccielos.cl/",
+    stack: ["WordPress", "Elementor", "WooCommerce", "Astra"],
+    pages: [
+      {
+        slug: "pccielos",
+        palette: ["#f7f7f5", "#111820", "#1e3a5f", "#c9a227"],
+        liveUrl: "https://pccielos.cl/",
+        notes: [],
+      },
+    ],
+  },
+  {
+    id: "mec",
+    tab: { es: "MEC", en: "MEC" },
+    title: { es: "MEC Sistemas Eléctricos", en: "MEC Sistemas Eléctricos" },
+    kind: { es: "Sitio web · Catálogo eléctrico", en: "Website · Electrical catalog" },
+    summary: {
+      es: "Sitio y catálogo de MEC Sistemas Eléctricos: líneas de productos, categorías, productos destacados, guía de productos y contacto.",
+      en: "MEC Sistemas Eléctricos's site and catalog: product lines, categories, featured products, product guide and contact.",
+    },
+    color: "#1a7a34",
+    url: "https://mec.cl/",
+    stack: ["WordPress", "Elementor", "WooCommerce", "Astra"],
+    pages: [
+      {
+        slug: "mec",
+        palette: ["#ffffff", "#14261a", "#1a7a34", "#7fbf3f"],
+        liveUrl: "https://mec.cl/",
+        notes: [],
+      },
+    ],
   },
 ];
