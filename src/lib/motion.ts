@@ -74,30 +74,8 @@ export function startMotion() {
   window.addEventListener("touchstart", touch, { passive: true });
   window.addEventListener("touchmove", touch, { passive: true });
 
-  // En iOS no llega nada hasta que el usuario da permiso (GyroButton); el listener ya queda puesto.
+  // El giroscopio se lee solo donde el navegador lo entrega sin pedir permiso (p. ej. Android).
   listenGyro();
-}
-
-/** iOS pide permiso explícito (con un toque del usuario) para leer el giroscopio. */
-export function needsGyroPermission() {
-  return (
-    typeof window !== "undefined" &&
-    typeof DeviceOrientationEvent !== "undefined" &&
-    typeof (DeviceOrientationEvent as unknown as { requestPermission?: unknown }).requestPermission === "function"
-  );
-}
-
-export async function requestGyro() {
-  try {
-    const request = (DeviceOrientationEvent as unknown as { requestPermission: () => Promise<string> }).requestPermission;
-    if ((await request()) === "granted") {
-      listenGyro();
-      return true;
-    }
-  } catch {
-    // Sin permiso: el sitio sigue con el dedo y el movimiento automático.
-  }
-  return false;
 }
 
 function listenGyro() {

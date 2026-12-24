@@ -3,7 +3,6 @@ import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/get-dictionary";
 import { CopyButton } from "./CopyButton";
 import { DecodeText } from "./DecodeText";
-import { GyroButton } from "./GyroButton";
 import { LocalTime } from "./LocalTime";
 import { PhotoCard } from "./PhotoCard";
 
@@ -50,9 +49,6 @@ export function HeroIntro({ locale, dict }: { locale: Locale; dict: Dictionary }
           {t.cta}
           <span aria-hidden="true">↓</span>
         </a>
-        <span className="md:hidden">
-          <GyroButton label={t.motion} />
-        </span>
       </div>
 
       {email && (

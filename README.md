@@ -62,7 +62,7 @@ propio chunk y se carga después de pintar):
 7. **Contacto** (`Contact`): una terminal con datos, correo y redes; la cámara se aleja.
 
 Alrededor de todo cae una lluvia de código (símbolos, no katakana) que hace de telón. El mouse, o el
-giroscopio en celular (en iPhone, después de tocar "Mover con el celular"), inclina la cámara; mouse,
+giroscopio en celular (solo donde el navegador lo entrega sin pedir permiso), inclina la cámara; mouse,
 dedo y giroscopio se leen una sola vez en `src/lib/motion.ts`. Con `prefers-reduced-motion` no hay
 animación propia, solo la que mueve el scroll. Sin WebGL quedan los textos. En escritorio el texto
 va a la izquierda y la escena a la derecha; en celular la escena va arriba y el texto abajo. El panel
