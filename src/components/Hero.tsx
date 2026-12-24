@@ -11,7 +11,7 @@ import { PhotoCard } from "./PhotoCard";
 // tamaños dependen también del alto para que el panel quepa sin scroll en laptops bajos.
 export function HeroIntro({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const t = dict.hero;
-  const { email, links, photo, initials } = siteConfig;
+  const { email, photo, initials } = siteConfig;
 
   return (
     <>
@@ -50,11 +50,6 @@ export function HeroIntro({ locale, dict }: { locale: Locale; dict: Dictionary }
           {t.cta}
           <span aria-hidden="true">↓</span>
         </a>
-        {links.github && (
-          <a href={links.github} target="_blank" rel="noopener noreferrer" className="link-underline font-mono text-[13px]">
-            GitHub <span aria-hidden="true">↗</span>
-          </a>
-        )}
         <span className="md:hidden">
           <GyroButton label={t.motion} />
         </span>
