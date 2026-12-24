@@ -119,11 +119,6 @@ export function Contact({ dict, number }: { dict: Dictionary; number: string }) 
             © {new Date().getFullYear()} · {t.credit}
           </p>
           <div className="flex gap-6">
-            {links.repo && (
-              <a href={links.repo} target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-accent">
-                {t.code} ↗
-              </a>
-            )}
             <a href="#main" className="transition-colors hover:text-accent">
               {t.backToTop} ↑
             </a>

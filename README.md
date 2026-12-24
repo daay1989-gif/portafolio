@@ -119,6 +119,5 @@ en cada push a `main`. Si el repo no se llama `<usuario>.github.io`, el sitio vi
 `/<repo>`: `next.config.ts` calcula ese `basePath` a partir del nombre del repo, y el workflow le
 pasa la URL de Pages en `NEXT_PUBLIC_SITE_URL` para el sitemap y las URLs canónicas.
 
-Recuerda actualizar `links.repo` en `src/content/site.ts` si el nombre del repositorio cambia. Para usar un dominio propio: configúralo en *Settings → Pages → Custom domain* y el
-workflow tomará la nueva URL. Si el sitio queda en la raíz del dominio, hay que dejar `basePath`
-vacío.
+Para usar un dominio propio: configúralo en *Settings → Pages → Custom domain* y el workflow
+tomará la nueva URL. Si el sitio queda en la raíz del dominio, hay que dejar `basePath` vacío.

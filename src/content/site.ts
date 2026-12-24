@@ -13,8 +13,6 @@ export const siteConfig = {
   links: {
     github: "https://github.com/daay1989-gif",
     linkedin: "https://www.linkedin.com/in/diego-aceituno-ya%C3%B1ez-5856032a5",
-    // Código de este sitio (pie de página).
-    repo: "https://github.com/daay1989-gif/portafolio",
   },
   // Ciudad que aparece junto al reloj en la presentación (por idioma).
   location: { es: "Santiago, Chile", en: "Santiago, Chile" },
